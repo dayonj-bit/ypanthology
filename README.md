@@ -1,7 +1,6 @@
 # 2026 YP ANTHOLOGY · Vercel 배포 파일
 
 - `index.html` — 사이트 전체 (글꼴·로고 포함)
-- `img/` — 카툰 표지와 원고 이미지
 - `vercel.json`, `package.json`
 
 ## 올리는 법
