@@ -1,19 +1,9 @@
-# YP ANTHOLOGY — An Invitation
+# 2026 YP ANTHOLOGY · Vercel 배포 파일
 
-정적 사이트. `index.html` 한 장에 로고(SVG)·폰트가 모두 들어 있어 따로 챙길 파일이 없습니다.
+- `index.html` — 사이트 전체 (글꼴·로고 포함)
+- `img/` — 카툰 표지와 원고 이미지
+- `vercel.json`, `package.json`
 
-## 파일
-- `index.html` — 온보딩, 픽션/카툰 카드 덱, 상세(프리뷰) 페이지
-- `vercel.json`, `package.json` — Vercel 설정
-
-## 작품 수정
-`index.html` 아래쪽 `DATA` 에서 작가·제목·태그·본문(body: 문단 배열)을 고칩니다.
-표지 이미지를 넣을 때는 이미지를 `index.html` 과 같은 폴더(또는 하위 폴더)에 올리고 `cover: "cover-934.jpg"` 처럼 적습니다.
-
-## Vercel 배포
-Framework Preset: **Other**, Build Command 없음, Output Directory 기본값.
-GitHub에 올릴 때 `index.html` 이 저장소 맨 위(루트)에 있어야 합니다.
-
-
-## 번역
-오른쪽 위 번역 아이콘은 Google 번역 웹사이트 위젯을 씁니다. API 키·서버 설정이 필요 없습니다.
+## 올리는 법
+이 폴더의 파일을 기존 프로젝트에 전부 덮어써요. 예전에 쓰던 `api` 폴더는 지워 주세요.
+번역은 Google 번역 웹사이트 위젯을 써서 API 키나 환경 변수가 필요 없어요.

@@ -1,5 +1,1 @@
-{
-  "name": "yp-anthology",
-  "private": true,
-  "type": "module"
-}
+{ "name": "yp-anthology", "private": true, "type": "module" }
